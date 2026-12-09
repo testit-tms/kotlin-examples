@@ -7,6 +7,7 @@ plugins {
 repositories {
     mavenLocal()
     mavenCentral()
+    maven { url = uri("https://jitpack.io") }
 }
 
 group = "org.example"
@@ -16,8 +17,8 @@ val kotest = "5.8.1"
 val adapterVersion = "[0,)"
 
 dependencies {
-    testImplementation("ru.testit:testit-kotlin-commons:$adapterVersion")
-    testImplementation("ru.testit:testit-adapter-kotest:$adapterVersion")
+    testImplementation("com.github.testit-tms.adapters-kotlin:testit-kotlin-commons:$adapterVersion")
+    testImplementation("com.github.testit-tms.adapters-kotlin:testit-adapter-kotest:$adapterVersion")
     testImplementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
     testImplementation("org.slf4j:slf4j-api:$slf4jVersion")
     testImplementation("org.slf4j:slf4j-simple:$slf4jVersion")
